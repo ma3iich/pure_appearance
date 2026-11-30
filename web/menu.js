@@ -42,6 +42,7 @@
         hair: '<circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.6 7.6 20 18M8.6 16.4 20 6"/>',
         facialhair: '<path d="M5 8c0 6.5 3 12 7 12s7-5.5 7-12"/><path d="M8 13c1.5-1 2.5-1 4 0 1.5-1 2.5-1 4 0"/><path d="M5 8V4M19 8V4"/>',
         makeup: '<path d="M9 21h6v-8H9z"/><path d="M10 13V7l4-3v9"/><path d="M7.5 21h9"/>',
+        ZONE_HAIR: '<circle cx="12" cy="9" r="5"/><path d="M7.5 20c0-2.6 2-4.6 4.5-4.6s4.5 2 4.5 4.6"/>',
         ZONE_HEAD: '<circle cx="12" cy="9" r="5"/><path d="M7.5 20c0-2.6 2-4.6 4.5-4.6s4.5 2 4.5 4.6"/>',
         ZONE_TORSO: '<path d="M7 4 3 7l2 4 2-1v10h10V10l2 1 2-4-4-3c-1 1.5-3 2.5-5 2.5S8 5.5 7 4z"/>',
         ZONE_LEFT_ARM: '<path d="M20 18c-2-6-4-10-8-12-2-1-4 0-4 2s2 3 4 3c-2 0-5 1-6 4"/>',
@@ -73,10 +74,10 @@
     var FACIAL = ['beard', 'eyebrows', 'chestHair'];
     var MAKEUP = ['makeUp', 'blush', 'lipstick'];
     var BARBER = ['hair'].concat(FACIAL, MAKEUP);
-    var ZONES = ['ZONE_HEAD', 'ZONE_TORSO', 'ZONE_LEFT_ARM', 'ZONE_RIGHT_ARM', 'ZONE_LEFT_LEG', 'ZONE_RIGHT_LEG'];
+    var ZONES = ['ZONE_HAIR', 'ZONE_HEAD', 'ZONE_TORSO', 'ZONE_LEFT_ARM', 'ZONE_RIGHT_ARM', 'ZONE_LEFT_LEG', 'ZONE_RIGHT_LEG'];
     var CAMERA = {
         heritage: 'face', face: 'face', skin: 'face', eyes: 'face', hair: 'face', facialhair: 'face', makeup: 'face',
-        ZONE_HEAD: 'face', ZONE_TORSO: 'chest', ZONE_LEFT_ARM: 'chest', ZONE_RIGHT_ARM: 'chest',
+        ZONE_HAIR: 'face', ZONE_HEAD: 'face', ZONE_TORSO: 'chest', ZONE_LEFT_ARM: 'chest', ZONE_RIGHT_ARM: 'chest',
         ZONE_LEFT_LEG: 'body', ZONE_RIGHT_LEG: 'body', worn: 'body', clothes: 'body', tattoos: 'chest'
     };
     var EYE_RGB = ['#3f7a3b', '#1f8f62', '#7fb3d9', '#2c6aa8', '#9a6a3a', '#5a3a22', '#8a6a2e', '#4a4f55', '#9aa1a8', '#d68aa3',
