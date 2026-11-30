@@ -21,12 +21,12 @@ Data.PROPS = { 0, 1, 2, 6, 7 }
 Data.EYE_COLORS = 32
 Data.NATIVE_FACES = 46
 
-Data.ZONES = { 'ZONE_HEAD', 'ZONE_TORSO', 'ZONE_LEFT_ARM', 'ZONE_RIGHT_ARM', 'ZONE_LEFT_LEG', 'ZONE_RIGHT_LEG' }
+Data.ZONES = { 'ZONE_HAIR', 'ZONE_HEAD', 'ZONE_TORSO', 'ZONE_LEFT_ARM', 'ZONE_RIGHT_ARM', 'ZONE_LEFT_LEG', 'ZONE_RIGHT_LEG' }
 
 Data.SECTIONS = {
     creation = { 'heritage', 'face', 'skin', 'eyes', 'hair', 'facialhair', 'makeup', 'clothes', 'tattoos' },
     barber = { 'hair', 'facialhair', 'makeup' },
-    tattoo = { 'ZONE_HEAD', 'ZONE_TORSO', 'ZONE_LEFT_ARM', 'ZONE_RIGHT_ARM', 'ZONE_LEFT_LEG', 'ZONE_RIGHT_LEG', 'worn' },
+    tattoo = { 'ZONE_HAIR', 'ZONE_HEAD', 'ZONE_TORSO', 'ZONE_LEFT_ARM', 'ZONE_RIGHT_ARM', 'ZONE_LEFT_LEG', 'ZONE_RIGHT_LEG', 'worn' },
     surgeon = { 'heritage', 'face', 'skin', 'eyes' },
 }
 
@@ -46,9 +46,7 @@ function Data.tattooList()
         byZone[t.zone][#byZone[t.zone] + 1] = copy
     end
     for zone, list in pairs(Tattoos or {}) do
-        if zone ~= 'ZONE_HAIR' then
-            for i = 1, #list do add(list[i], false) end
-        end
+        for i = 1, #list do add(list[i], false) end
     end
     for i = 1, #(Config.AddonTattoos or {}) do add(Config.AddonTattoos[i], true) end
     Data._tattoos = { byName = byName, byZone = byZone }
