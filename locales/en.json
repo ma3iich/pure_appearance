@@ -19,6 +19,7 @@
             "hair": "Hair",
             "facialhair": "Facial hair",
             "makeup": "Makeup",
+            "ZONE_HAIR": "Hair",
             "ZONE_HEAD": "Head",
             "ZONE_TORSO": "Torso",
             "ZONE_LEFT_ARM": "Left arm",
